@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=LUAU+SCRIPT+HUB%3BAUTO-FARM+%2B+QUEST+ROUTING%3BVISUAL+OVERLAYS+%2B+WAYPOINTS" width="100%" alt="Luau script hub, auto-farm, visual overlays and waypoints" /></p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/roblox-executor"><img src="https://img.shields.io/badge/DOWNLOAD-ROBLOX-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open Roblox download page" /></a>
+  <a href="https://gitapp.best/app/roblox-executor"><img src="https://img.shields.io/badge/DOWNLOAD-ROBLOX-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open Roblox download page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -54,7 +54,7 @@ The source lists Solara, Wave, Synapse Z, Swift, and Xeno alongside its Hyperion
 
 ## Setup
 
-1. Open the [download page](https://gitapp.click/app/roblox-executor).
+1. Open the [download page](https://gitapp.best/app/roblox-executor).
 2. Choose a setup method: the source describes a Windows setup command or an offline ZIP archive.
 3. If using the archive, extract it to a local folder using the password below.
 4. Review `config/settings.json` and run the application.
@@ -66,7 +66,7 @@ The source lists Solara, Wave, Synapse Z, Swift, and Xeno alongside its Hyperion
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/roblox-executor"><img src="https://img.shields.io/badge/DOWNLOAD-ROBLOX-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open Roblox download page" /></a>
+  <a href="https://gitapp.best/app/roblox-executor"><img src="https://img.shields.io/badge/DOWNLOAD-ROBLOX-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open Roblox download page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
